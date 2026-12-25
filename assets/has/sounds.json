@@ -1,0 +1,7 @@
+{
+    "system.check_status":{
+        "sounds": [
+            "has:check_status"
+        ]
+    }
+}
