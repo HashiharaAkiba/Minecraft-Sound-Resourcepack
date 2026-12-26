@@ -9,6 +9,41 @@
           "type": "minecraft:model",
           "model": "has:item/red_card"
         }
+      },
+      {
+        "when": "black_card",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/black_card"
+        }
+      },
+      {
+        "when": "zone_a",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/zone_a"
+        }
+      },
+      {
+        "when": "zone_b",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/zone_b"
+        }
+      },
+      {
+        "when": "zone_c",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/zone_c"
+        }
+      },
+      {
+        "when": "zone_d",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/zone_d"
+        }
       }
     ],
     "fallback": {
