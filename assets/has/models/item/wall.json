@@ -2,8 +2,8 @@
 	"format_version": "1.21.6",
 	"credit": "Made with Blockbench",
 	"textures": {
-		"0": "has:item/quartz_bricks",
-		"particle": "has:item/quartz_bricks"
+		"0": "has:item/wall",
+		"particle": "has:item/wall"
 	},
 	"elements": [
 		{
