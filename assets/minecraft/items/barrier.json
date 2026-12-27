@@ -1,0 +1,33 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "camera",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/camera"
+        }
+      },
+      {
+        "when": "screen_block",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/screen_block"
+        }
+      },
+      {
+        "when": "wall",
+        "model": {
+          "type": "minecraft:model",
+          "model": "has:item/wall"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/barrier"
+    }
+  }
+}
